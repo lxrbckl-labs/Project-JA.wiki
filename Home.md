@@ -1,6 +1,8 @@
 ### `Installation`
 ```
 git clone https://github.com/lxRbckl/Project-JA.git
+
+cd Project-JA
 echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
 ```
 
