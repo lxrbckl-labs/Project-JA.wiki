@@ -1,4 +1,4 @@
-### Using Kubernetes
+### Applying Kubernetes
 ```
 apiVersion: v1
 kind: Pod
