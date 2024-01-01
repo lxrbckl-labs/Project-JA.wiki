@@ -1,4 +1,4 @@
-### `Installation`
+### `The Installation`
 ```
 git clone https://github.com/lxRbckl/Project-JA.git
 
