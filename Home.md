@@ -6,7 +6,7 @@ cd Project-JA
 echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
 ```
 
-### `Applying Kubernetes`
+### `Using Kubernetes`
 ```
 apiVersion: v1
 kind: Pod
