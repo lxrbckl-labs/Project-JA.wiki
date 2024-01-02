@@ -3,10 +3,9 @@
 git clone https://github.com/lxRbckl/Project-JA.git
 
 cd Project-JA
-echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
 
-cd .git/hooks
-chmod +x pre-commit
+echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
 ```
 
 ### `Using Kubernetes`
