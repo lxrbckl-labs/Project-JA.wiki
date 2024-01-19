@@ -7,6 +7,7 @@ cd Project-JA
 echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
+`What the following does`
 
 ### `Using Kubernetes`
 ```
@@ -24,3 +25,4 @@ spec:
         - name: tokendiscord
           value: ""
 ```
+`What the following does`
