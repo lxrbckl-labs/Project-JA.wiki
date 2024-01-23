@@ -16,6 +16,7 @@ kind: Pod
 metadata:
   name: ja
 spec:
+  restartPolicy: Always
   containers:
     - name: ja
       image: lxrbckl/project-ja:latest
