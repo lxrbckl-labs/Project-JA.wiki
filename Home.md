@@ -27,6 +27,3 @@ spec:
           value: ""
 ```
 *`What the following does`*
-
-
-insert https://hub.docker.com/r/lxrbckl/project-ja
