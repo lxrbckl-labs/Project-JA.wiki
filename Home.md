@@ -7,7 +7,7 @@ cd Project-JA
 echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
-*`What the following does; installation for developer mode`*
+*`What the following does; this installation for developer mode`*
 
 ### `Using Kubernetes`
 ```
