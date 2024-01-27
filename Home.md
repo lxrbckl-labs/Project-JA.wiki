@@ -1,5 +1,5 @@
 ### `Installation`
-```
+```bash
 git clone https://github.com/lxRbckl/Project-JA.git
 
 cd Project-JA
@@ -10,7 +10,7 @@ chmod +x .git/hooks/pre-commit
 *`What the following does; this installation for developer mode`*
 
 ### `Using Kubernetes`
-```
+```yaml
 apiVersion: v1
 kind: Pod
 metadata:
