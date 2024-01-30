@@ -1,1 +1,0 @@
-### `Resources` [`Docker Hub`](https://hub.docker.com/r/lxrbckl/project-ja)
