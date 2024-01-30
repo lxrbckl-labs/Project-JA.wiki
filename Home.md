@@ -9,6 +9,8 @@ chmod +x .git/hooks/pre-commit
 ```
 *`What the following does; this installation for developer mode`*
 
+---
+
 ### `Using Kubernetes`
 ```yaml
 apiVersion: v1
@@ -27,3 +29,7 @@ spec:
           value: ""
 ```
 *`What the following does`*
+
+---
+
+### [`Docker Hub`](https://hub.docker.com/r/lxrbckl/project-ja)
