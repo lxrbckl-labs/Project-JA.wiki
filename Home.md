@@ -24,9 +24,18 @@ spec:
       image: lxrbckl/project-ja:latest
       env:
         - name: tokenopenai
-          value: ""
+          value: ''
         - name: tokendiscord
-          value: ""
+          value: ''
+        - name: guildId
+          value: '974210528958369863'
+        - name: channelId
+          value: '1061387142082863104'
+        - name: applicationId
+          value: '970221184065081374'
+        - name: gptModel
+          value: 'gpt-3.5-turbo'
+
 ```
 *`What the following does`*
 
