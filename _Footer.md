@@ -4,6 +4,6 @@
 </p>
 <div align="center">
   
-  `In loving memory of Kyle, our beloved aquatic friend.`
+  #### `In loving memory of Kyle, our beloved aquatic friend.`
 
 </div>
