@@ -28,11 +28,11 @@ spec:
         - name: tokendiscord
           value: ''
         - name: guildId
-          value: '974210528958369863'
+          value: ''
         - name: channelId
-          value: '1061387142082863104'
+          value: ''
         - name: applicationId
-          value: '970221184065081374'
+          value: ''
         - name: gptModel
           value: 'gpt-3.5-turbo'
 
