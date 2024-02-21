@@ -21,11 +21,11 @@ services:
     deploy:
       replicas: 1
     environment:
+      - guildId=
+      - gptModel=
+      - channelId=
       - tokenopenai=
       - tokendiscord=
-      - gptModel=
-      - guildId=
-      - channelId=
       - applicationId=
 ```
 *`What the following does`*
