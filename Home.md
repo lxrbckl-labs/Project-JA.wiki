@@ -13,29 +13,20 @@ chmod +x .git/hooks/pre-commit
 
 ### `Docker Compose`
 ```yaml
-apiVersion: v1
-kind: Pod
-metadata:
-  name: ja
-spec:
-  restartPolicy: Always
-  containers:
-    - name: ja
-      image: lxrbckl/project-ja:latest
-      env:
-        - name: tokenopenai
-          value: ''
-        - name: tokendiscord
-          value: ''
-        - name: guildId
-          value: ''
-        - name: channelId
-          value: ''
-        - name: applicationId
-          value: ''
-        - name: gptModel
-          value: 'gpt-3.5-turbo'
+version: '3.8'
 
+services:
+  ja:
+    image: lxrbckl/project-ja:latest
+    deploy:
+      replicas: 1
+    environment:
+      - tokenopenai=
+      - tokendiscord=
+      - gptModel=gpt-3.5-turbo
+      - guildId=974210528958369863
+      - channelId=1061387142082863104
+      - applicationId=970221184065081374
 ```
 *`What the following does`*
 
