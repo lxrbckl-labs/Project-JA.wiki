@@ -11,7 +11,7 @@ chmod +x .git/hooks/pre-commit
 
 ---
 
-### `Using Kubernetes`
+### `Docker Compose`
 ```yaml
 apiVersion: v1
 kind: Pod
