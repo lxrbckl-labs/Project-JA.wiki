@@ -23,10 +23,10 @@ services:
     environment:
       - tokenopenai=
       - tokendiscord=
-      - gptModel=gpt-3.5-turbo
-      - guildId=974210528958369863
-      - channelId=1061387142082863104
-      - applicationId=970221184065081374
+      - gptModel=
+      - guildId=
+      - channelId=
+      - applicationId=
 ```
 *`What the following does`*
 
