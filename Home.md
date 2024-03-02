@@ -8,12 +8,17 @@ services:
     deploy:
       replicas: 1
     environment:
-      - guildId=
-      - gptModel=
-      - channelId=
       - tokenopenai=
       - tokendiscord=
+
+      - gptModel=gpt-3.5-turbo
+
+      - guildId=
+      - channelId=
       - applicationId=
+
+x-global:
+  pull: always
 ```
 *`What the following does`*
 
