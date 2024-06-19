@@ -1,5 +1,8 @@
-### `Docker Compose`
-```yaml
+## Docker Compose
+
+*`docker-compose.yml`*
+> `variable` **`required?`** `variable purpose`
+```yml
 version: '3.8'
 
 services:
@@ -20,8 +23,10 @@ services:
 x-global:
   pull: always
 ```
-*`What the following does`*
 
 ---
 
-### [`Docker Hub`](https://hub.docker.com/r/lxrbckl/project-ja)
+## Resources
+[`Docker Hub`](https://hub.docker.com/r/lxrbckl/project-ja)
+
+---
