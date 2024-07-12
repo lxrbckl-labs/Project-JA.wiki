@@ -1,9 +1,8 @@
 # Project Title
-<p align="justify">
-Insert Here
-</p>
+> Interact with the mystical conch shell, engage in weekly conversation prompts, and delegate decision-making.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
