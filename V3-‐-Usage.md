@@ -19,9 +19,6 @@ services:
       - guildId=
       - channelId=
       - applicationId=
-
-x-global:
-  pull: always
 ```
 
 ---
