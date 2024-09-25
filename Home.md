@@ -1,7 +1,7 @@
 ## Versions
 [`V3 Wiki`](https://github.com/lxRbckl/Project-JA/wiki/V3)
 
-
+# 
 
 <p align="center">
   
@@ -12,3 +12,5 @@
   *In loving memory of **Kyle**, our beloved aquatic friend.*
 
 </div>
+
+---
